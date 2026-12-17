@@ -1,6 +1,6 @@
 ---
 name: 💬 Question
-about: Got a question? Ask us on Gitter! 🤗
+about: Got a question? Ask us on Zulip! 🤗
 
 ---
 
